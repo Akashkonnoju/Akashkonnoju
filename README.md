@@ -14,6 +14,12 @@ I'm a B.Tech Computer Science and Engineering student with a Diploma in Electron
 
 ## Selected work
 
+### [SecureLens ↗](https://akashkonnoju.github.io/securelens/)
+
+A privacy-first website security header auditor with explainable configuration checks, sanitized report export and an optional authorized HTTPS collector. [Source code](https://github.com/Akashkonnoju/securelens).
+
+`JavaScript` `Python` `HTTP` `Defensive Security`
+
 ### [StudentHub India ↗](https://studenthub.akashkonnoju545.workers.dev/)
 
 A live, free academic toolkit designed for Telangana B.Tech and diploma students. It brings attendance calculations, configurable CGPA and SGPA tools, exam countdowns and study planning into one place.

@@ -1,43 +1,52 @@
-# Hi, I'm Akash Konnoju
+<p align="center"><img src="assets/profile-banner.svg" alt="Akash Konnoju — Building software that solves real problems" width="100%"></p>
 
-**Computer Science Engineering student | Aspiring software developer**
+<p align="center">
+  <a href="https://studenthub.akashkonnoju545.workers.dev/"><strong>Explore StudentHub India</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/Akashkonnoju?tab=repositories"><strong>Browse repositories</strong></a>
+</p>
 
-I build practical web and software projects, with a particular interest in student productivity tools, full-stack development and problem solving. My background in Electronics and Communication Engineering gives me an interest in both software and technology fundamentals.
+## From ideas to useful software
 
-[**Explore StudentHub India ↗**](https://studenthub.akashkonnoju545.workers.dev/)
+I'm a B.Tech Computer Science and Engineering student with a Diploma in Electronics and Communication Engineering. I enjoy turning everyday problems into practical applications, experimenting with new technologies and learning by building.
 
----
+**My focus:** student-first products, web applications, backend systems and software that is simple to use.
 
-## About me
+## Selected work
 
-- Pursuing B.Tech in Computer Science and Engineering, following a Diploma in Electronics and Communication Engineering.
-- Learning through hands-on projects, academic coursework and hackathons.
-- Focused on building useful applications, improving code quality and understanding backend development.
+### [StudentHub India ↗](https://studenthub.akashkonnoju545.workers.dev/)
 
-## Featured projects
+A live, free academic toolkit designed for Telangana B.Tech and diploma students. It brings attendance calculations, configurable CGPA and SGPA tools, exam countdowns and study planning into one place.
 
-| Project | What it does | Technology | Status |
-| :--- | :--- | :--- | :--- |
-| [StudentHub India](https://studenthub.akashkonnoju545.workers.dev/) | Academic calculators, exam countdown and study planning for students | HTML, CSS, JavaScript, Cloudflare | Live website |
-| [Polar Connect](https://github.com/Akashkonnoju/project-polar/tree/improvement/local-setup-security) | Academic hackathon portal prototype with a REST API and authentication | Python, Django, REST Framework, SQLite / MySQL | Local backend tested |
-| [StudyFlow](https://github.com/Akashkonnoju/studyFlow/tree/improvement/functional-planner) | Study planner, task management, calendar and focus timer | Flutter, Dart | Development / runtime testing pending |
+`HTML` `CSS` `JavaScript` `Cloudflare`
 
-## Technologies I work with
+### [Polar Connect ↗](https://github.com/Akashkonnoju/project-polar/tree/improvement/local-setup-security)
 
-| Area | Tools and languages |
+An academic hackathon portal prototype exploring structured content, REST APIs, authentication and database-backed application development.
+
+`Python` `Django` `REST Framework` `SQLite` `MySQL`
+
+### [StudyFlow ↗](https://github.com/Akashkonnoju/studyFlow/tree/improvement/functional-planner)
+
+A Flutter study-planning project centered on daily tasks, calendar navigation, a focus timer and progress tracking.
+
+`Flutter` `Dart`
+
+## My development toolkit
+
+| | Technologies |
 | :--- | :--- |
-| Programming | C, Python, Java, JavaScript, Dart |
-| Web development | HTML, CSS, JavaScript |
-| Backend and databases | Django, Django REST Framework, PHP, MySQL, SQLite |
-| App development | Flutter |
-| Development tools | Git, GitHub, VS Code, Cloudflare |
+| **Languages I'm exploring** | C · Java · Python · JavaScript · Dart |
+| **Web & backend** | HTML · CSS · PHP · Django · REST APIs |
+| **Data & apps** | MySQL · SQLite · Flutter |
+| **Developer tools** | Git · GitHub · VS Code · Cloudflare |
 
-## Currently learning
+## What I'm building toward
 
-- Data structures and algorithms
-- REST APIs, database design and backend security
-- Testing, deployment and maintainable software development
+- Stronger foundations in data structures, algorithms and system design.
+- Reliable full-stack development with secure, well-documented APIs.
+- Thoughtful interfaces that make technology accessible and useful.
 
 ---
 
-**Building useful software, one project at a time.**
+<p align="center"><strong>Curiosity is the starting point. Building is how I learn.</strong></p>
